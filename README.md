@@ -2,11 +2,8 @@
 
 The French Republican era opens on 22 September 1792, the autumn equinox date in Paris. Its law linked New Year to the Paris equinox. Months are grouped by season and divide into three décades of ten days. The five or six complementary days precede the next Vendémiaire. Years III, VII and XI were long in the early historical sequence.
 
-The InfiltratorOS calendar resource `french-republican` implements the [French Republican Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `french-republican` implements the rules in the [French Republican Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify
