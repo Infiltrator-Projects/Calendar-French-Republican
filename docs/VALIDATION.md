@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `551b76e26e11`. See the [current build and test](../README.md#build-and-test).
+
 # French Republican Calendar — copy validation
 
 ## Completed checks

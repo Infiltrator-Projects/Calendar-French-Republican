@@ -17,8 +17,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-msgid "Vendmiaire"
-msgstr ""
+msgid "Vendémiaire"
+msgstr "Vendémiaire"
 
 msgid "Brumaire"
 msgstr "Brumaire"
@@ -26,20 +26,20 @@ msgstr "Brumaire"
 msgid "Frimaire"
 msgstr "Frimaire"
 
-msgid "Nivse"
-msgstr ""
+msgid "Nivôse"
+msgstr "Nivôse"
 
-msgid "Pluvise"
-msgstr ""
+msgid "Pluviôse"
+msgstr "Pluviôse"
 
-msgid "Ventse"
-msgstr ""
+msgid "Ventôse"
+msgstr "Ventôse"
 
 msgid "Germinal"
 msgstr "Germinal"
 
-msgid "Floral"
-msgstr ""
+msgid "Floréal"
+msgstr "Floréal"
 
 msgid "Prairial"
 msgstr "Prairial"
