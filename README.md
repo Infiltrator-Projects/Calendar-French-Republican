@@ -4,6 +4,7 @@ The French Republican era opens on 22 September 1792, the autumn equinox date in
 
 The InfiltratorOS calendar resource `french-republican` implements the rules in the [French Republican Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=15) from page 15
 - [Source history](SOURCE.md)
 
 ## Build and verify
