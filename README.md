@@ -23,3 +23,7 @@ The portable resource is `build/French Republican Calendar.so`. Use `make deb` i
 ## Model boundary
 
 The continuation is a defined arithmetic convention. Paris equinox time, proposed continuations and the historical end of regular use on 1 January 1806 are distinct issues. A decimal clock is an independent choice.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/French Republican.so` and `/System/Resources/Manuals/Calendars/French Republican.pdf`. The package identifier remains `calendar-french-republican`.
